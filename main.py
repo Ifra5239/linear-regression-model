@@ -4,7 +4,6 @@ from src.transformation import encoding, scalling
 from src.splitting import train_test_split
 from src.training  import training
 from utils.utils import save_model
-# from prediction import pre
 from utils.utils import model_load
 from utils.utils import r2_score
 
@@ -19,7 +18,6 @@ x_train, x_test, y_train, y_test = train_test_split(x,y,train_size=0.8,test_size
 print("spliting")
 x_train_scalling, x_test_scalling = scalling(x_train, x_test)
 print("scaling")
-# print(data)
 model = training(x_train,y_train)
 print("taining")
 save_model(model)
